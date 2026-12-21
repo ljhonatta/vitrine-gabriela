@@ -30,11 +30,13 @@ main{padding:18px 16px 40px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
 .card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(107,90,75,.12)}
 .ft{aspect-ratio:1;background:#fff;display:grid;place-items:center;padding:10px}
-.ft img{width:100%;height:100%;object-fit:contain}
+.ft{position:relative;overflow:hidden}.ft img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:contain}
+.selo-c{position:absolute;z-index:1;top:8px;left:8px;background:#b5473a;color:#fff;font:700 10px/1 var(--sans);letter-spacing:.06em;padding:6px 8px;border-radius:6px}
+.pz{font-size:11px;line-height:1.25;color:#b5473a;font-weight:600}
 .tx{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1;border-top:1px solid var(--line)}
 h3{font:400 14px/1.3 var(--serif);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
-.pr{font-weight:600;font-size:16px}.pr small{display:block;font-weight:400;font-size:11.5px;color:var(--mut)}
-.bt{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--btn);color:#fff;border-radius:10px;padding:9px 8px;font-size:12.5px;font-weight:500}
+.pr{font-weight:800;font-size:19px}.pr small{display:block;font-weight:400;font-size:11.5px;color:var(--mut)}
+.bt{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:var(--btn);color:#fff;border-radius:10px;padding:12px 6px;font-size:clamp(11px,3.2vw,13.5px);font-weight:800;letter-spacing:.04em;white-space:nowrap}
 .vazio{display:none;text-align:center;color:var(--mut);padding:40px 0}
 .sec,.dest{margin-top:34px}.sec:first-of-type{margin-top:22px}
 .sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:10px}
@@ -75,74 +77,82 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Favoritos da semana</h2><p>Escolhidos a dedo pra sua casa</p></div>
       <div class="rail">
     <a class="card" data-c="natal" data-n="árvore de natal luxo 2,10 m com 1200 galhos" href="https://meli.la/1DP1st2" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_730636-MLA120259956309_102026-AB.webp" alt="Árvore de Natal Luxo 2,10 m com 1200 Galhos" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_730636-MLA120259956309_102026-AB.webp" alt="Árvore de Natal Luxo 2,10 m com 1200 Galhos" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Árvore de Natal Luxo 2,10 m com 1200 Galhos</h3>
         <div class="pr">R$ 219,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="aparelho de jantar tramontina floralis 20 peças" href="https://meli.la/2Y5Fqk2" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_919598-MLA95700717574_102025-AB.webp" alt="Aparelho de Jantar Tramontina Floralis 20 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_919598-MLA95700717574_102025-AB.webp" alt="Aparelho de Jantar Tramontina Floralis 20 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Aparelho de Jantar Tramontina Floralis 20 Peças</h3>
         <div class="pr">R$ 220,63<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="manta de tricô para sofá 150x90 cm" href="https://meli.la/1tjkJjU" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_844190-MLB80202197371_102024-AB.webp" alt="Manta de Tricô para Sofá 150x90 cm" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_844190-MLB80202197371_102024-AB.webp" alt="Manta de Tricô para Sofá 150x90 cm" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Manta de Tricô para Sofá 150x90 cm</h3>
         <div class="pr">R$ 175,49<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="6 taças de cristal para champanhe bohemia 220 ml" href="https://meli.la/2SfwKE4" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_847380-MLA99954620069_112025-AB.webp" alt="6 Taças de Cristal para Champanhe Bohemia 220 ml" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_847380-MLA99954620069_112025-AB.webp" alt="6 Taças de Cristal para Champanhe Bohemia 220 ml" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>6 Taças de Cristal para Champanhe Bohemia 220 ml</h3>
         <div class="pr">R$ 103,00<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="kit 3 difusores elétricos de porcelana via aroma" href="https://meli.la/2sKqLet" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_727159-MLU73714901260_012024-AB.webp" alt="Kit 3 Difusores Elétricos de Porcelana Via Aroma" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_727159-MLU73714901260_012024-AB.webp" alt="Kit 3 Difusores Elétricos de Porcelana Via Aroma" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 3 Difusores Elétricos de Porcelana Via Aroma</h3>
         <div class="pr">R$ 135,00<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit tábua de frios em bambu com espátulas" href="https://meli.la/2Zef57H" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_770473-MLB110094277229_042026-AB.webp" alt="Kit Tábua de Frios em Bambu com Espátulas" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_770473-MLB110094277229_042026-AB.webp" alt="Kit Tábua de Frios em Bambu com Espátulas" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Tábua de Frios em Bambu com Espátulas</h3>
         <div class="pr">R$ 78,00<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de toalhas buddemeyer bella extra soft" href="https://meli.la/1mr2E9x" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_947482-MLA99701000484_122025-AB.webp" alt="Jogo de Toalhas Buddemeyer Bella Extra Soft" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_947482-MLA99701000484_122025-AB.webp" alt="Jogo de Toalhas Buddemeyer Bella Extra Soft" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Toalhas Buddemeyer Bella Extra Soft</h3>
         <div class="pr">R$ 209,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="kit relógio, colar e brincos ponto de luz" href="https://meli.la/21dP3De" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_981420-MLA95134441788_102025-AB.webp" alt="Kit Relógio, Colar e Brincos Ponto de Luz" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_981420-MLA95134441788_102025-AB.webp" alt="Kit Relógio, Colar e Brincos Ponto de Luz" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Relógio, Colar e Brincos Ponto de Luz</h3>
         <div class="pr">R$ 145,40<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
@@ -151,137 +161,152 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Natal</h2><p>Árvore, luzes e enfeites pra casa brilhar</p></div>
       <div class="grid">
     <a class="card" data-c="natal" data-n="kit 12 caixas natalinas para presente" href="https://meli.la/2rxSJVd" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_985686-MLB123466042975_122026-AB.webp" alt="Kit 12 Caixas Natalinas para Presente" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_985686-MLB123466042975_122026-AB.webp" alt="Kit 12 Caixas Natalinas para Presente" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 12 Caixas Natalinas para Presente</h3>
         <div class="pr">R$ 49,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="arranjo de centro de mesa natal com led" href="https://meli.la/2uGT1CE" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_859829-MLB123823443129_122026-AB.webp" alt="Arranjo de Centro de Mesa Natal com LED" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_859829-MLB123823443129_122026-AB.webp" alt="Arranjo de Centro de Mesa Natal com LED" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Arranjo de Centro de Mesa Natal com LED</h3>
         <div class="pr">R$ 76,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="árvore de natal premium 1,80 m cheia" href="https://meli.la/1j3cWNi" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_604620-MLA115410600760_082026-AB.webp" alt="Árvore de Natal Premium 1,80 m Cheia" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_604620-MLA115410600760_082026-AB.webp" alt="Árvore de Natal Premium 1,80 m Cheia" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Árvore de Natal Premium 1,80 m Cheia</h3>
         <div class="pr">R$ 132,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="árvore de natal luxo 2,10 m com 1200 galhos" href="https://meli.la/1DP1st2" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_730636-MLA120259956309_102026-AB.webp" alt="Árvore de Natal Luxo 2,10 m com 1200 Galhos" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_730636-MLA120259956309_102026-AB.webp" alt="Árvore de Natal Luxo 2,10 m com 1200 Galhos" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Árvore de Natal Luxo 2,10 m com 1200 Galhos</h3>
         <div class="pr">R$ 219,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="árvore de natal 1,80 m com 627 galhos" href="https://meli.la/2Pcwa7F" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_648997-MLB120591746256_112026-AB.webp" alt="Árvore de Natal 1,80 m com 627 Galhos" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_648997-MLB120591746256_112026-AB.webp" alt="Árvore de Natal 1,80 m com 627 Galhos" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Árvore de Natal 1,80 m com 627 Galhos</h3>
         <div class="pr">R$ 96,76<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="kit 4 capas de almofada natalinas 45x45" href="https://meli.la/2kuzXst" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_658808-MLA123618181181_122026-AB.webp" alt="Kit 4 Capas de Almofada Natalinas 45x45" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_658808-MLA123618181181_122026-AB.webp" alt="Kit 4 Capas de Almofada Natalinas 45x45" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 4 Capas de Almofada Natalinas 45x45</h3>
         <div class="pr">R$ 25,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="kit 50 bolas de natal com glitter 4 cm" href="https://meli.la/2xVTuSA" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_997635-MLB122924567987_122026-AB.webp" alt="Kit 50 Bolas de Natal com Glitter 4 cm" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_997635-MLB122924567987_122026-AB.webp" alt="Kit 50 Bolas de Natal com Glitter 4 cm" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 50 Bolas de Natal com Glitter 4 cm</h3>
         <div class="pr">R$ 39,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="fio de fada 100 leds 10 m branco quente" href="https://meli.la/2b7gVDz" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_912383-MLA118441549986_102026-AB.webp" alt="Fio de Fada 100 LEDs 10 m Branco Quente" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_912383-MLA118441549986_102026-AB.webp" alt="Fio de Fada 100 LEDs 10 m Branco Quente" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Fio de Fada 100 LEDs 10 m Branco Quente</h3>
         <div class="pr">R$ 19,25<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="cascata de natal 400 leds 10 m branco quente" href="https://meli.la/1dMbQjk" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_820930-MLA117133373939_092026-AB.webp" alt="Cascata de Natal 400 LEDs 10 m Branco Quente" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_820930-MLA117133373939_092026-AB.webp" alt="Cascata de Natal 400 LEDs 10 m Branco Quente" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Cascata de Natal 400 LEDs 10 m Branco Quente</h3>
         <div class="pr">R$ 54,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="cortina de led fio de fada 300 led 3x3m 8 modos com controle para decoração quarto/natal/casamento" href="https://s.shopee.com.br/60U7FAsq6g" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-81z1k-me7jhbi32byad0.webp" alt="Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 20 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-81z1k-me7jhbi32byad0.webp" alt="Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento</h3>
         <div class="pr">R$ 27,30<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="cortina de luz led branco quente 3x3 m ou 4x3 m usb com controle remoto e 8 modos" href="https://s.shopee.com.br/gSatNz7xy" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7rdxa-ly58kn0dlmr881.webp" alt="Cortina de Luz LED Branco Quente 3x3 m ou 4x3 m USB com Controle Remoto e 8 Modos" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 10 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7rdxa-ly58kn0dlmr881.webp" alt="Cortina de Luz LED Branco Quente 3x3 m ou 4x3 m USB com Controle Remoto e 8 Modos" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Cortina de Luz LED Branco Quente 3x3 m ou 4x3 m USB com Controle Remoto e 8 Modos</h3>
         <div class="pr">R$ 25,59<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="azevinho artificial de natal,holly berry vermelho natalino p/decoracao de arvore de natal,guirlanda,visco 1 amarrado com" href="https://s.shopee.com.br/6q3EEjSrPS" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m1y8dpwno7rza8.webp" alt="azevinho artificial de natal,holly berry vermelho natalino p/decoracao de arvore de natal,guirlanda,visco 1 amarrado com" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 10 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m1y8dpwno7rza8.webp" alt="azevinho artificial de natal,holly berry vermelho natalino p/decoracao de arvore de natal,guirlanda,visco 1 amarrado com" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>azevinho artificial de natal,holly berry vermelho natalino p/decoracao de arvore de natal,guirlanda,visco 1 amarrado com</h3>
         <div class="pr">R$ 14,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="cascata 100 led 3 metros natal luz fixa e 8 função decoração uso interno-marca ll" href="https://s.shopee.com.br/3g6CSvMyvj" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lq-muv1bcwv7r4096.webp" alt="Cascata 100 Led 3 Metros Natal Luz Fixa E 8 Função Decoração uso interno-MARCA LL" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 9 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lq-muv1bcwv7r4096.webp" alt="Cascata 100 Led 3 Metros Natal Luz Fixa E 8 Função Decoração uso interno-MARCA LL" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Cascata 100 Led 3 Metros Natal Luz Fixa E 8 Função Decoração uso interno-MARCA LL</h3>
         <div class="pr">R$ 29,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="decoração p/árvore de natal usb rgb/luz quente 100/200 led 10/20m à prova d&#39;água ultra" href="https://s.shopee.com.br/AKd6PEeO6S" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-mdm3zx08jxdl1c.webp" alt="Decoração P/Árvore de Natal USB RGB/Luz Quente 100/200 LED 10/20M À Prova D&#39;água ULTRA" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 7 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-mdm3zx08jxdl1c.webp" alt="Decoração P/Árvore de Natal USB RGB/Luz Quente 100/200 LED 10/20M À Prova D&#39;água ULTRA" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Decoração P/Árvore de Natal USB RGB/Luz Quente 100/200 LED 10/20M À Prova D&#39;água ULTRA</h3>
         <div class="pr">R$ 15,75<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="natal" data-n="10 unid . flores artificiais árvore de natal glitter decoração presente de ano novo anjin" href="https://s.shopee.com.br/1BOrUPhg9g" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-82595-mg59v699hhjfbc.webp" alt="10 Unid . Flores Artificiais Árvore De Natal Glitter Decoração Presente De Ano Novo ANJIN" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 7 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-82595-mg59v699hhjfbc.webp" alt="10 Unid . Flores Artificiais Árvore De Natal Glitter Decoração Presente De Ano Novo ANJIN" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>10 Unid . Flores Artificiais Árvore De Natal Glitter Decoração Presente De Ano Novo ANJIN</h3>
         <div class="pr">R$ 19,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
@@ -290,317 +315,352 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Mesa & ceia</h2><p>Louça, taças e mesa posta pra ceia</p></div>
       <div class="grid">
     <a class="card" data-c="mesa" data-n="velas retorcidas com glitter para mesa posta" href="https://meli.la/2huHfxE" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_676693-MLB121439856994_122026-AB.webp" alt="Velas Retorcidas com Glitter para Mesa Posta" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_676693-MLB121439856994_122026-AB.webp" alt="Velas Retorcidas com Glitter para Mesa Posta" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Velas Retorcidas com Glitter para Mesa Posta</h3>
         <div class="pr">R$ 31,17<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="trilho de mesa posta natal 45x220 cm" href="https://meli.la/2BGqtn6" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_759824-MLB116765343231_082026-AB.webp" alt="Trilho de Mesa Posta Natal 45x220 cm" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_759824-MLB116765343231_082026-AB.webp" alt="Trilho de Mesa Posta Natal 45x220 cm" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Trilho de Mesa Posta Natal 45x220 cm</h3>
         <div class="pr">R$ 56,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit jogo americano natal 12 peças" href="https://meli.la/1HBBxVB" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_619349-MLB119176547210_112026-AB.webp" alt="Kit Jogo Americano Natal 12 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_619349-MLB119176547210_112026-AB.webp" alt="Kit Jogo Americano Natal 12 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Jogo Americano Natal 12 Peças</h3>
         <div class="pr">R$ 99,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="petisqueira de bambu magnética lumai" href="https://meli.la/1XEfjh6" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_843674-MLA123319062941_122026-AB.webp" alt="Petisqueira de Bambu Magnética Lumai" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_843674-MLA123319062941_122026-AB.webp" alt="Petisqueira de Bambu Magnética Lumai" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Petisqueira de Bambu Magnética Lumai</h3>
         <div class="pr">R$ 149,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit tábua de frios em bambu com espátulas" href="https://meli.la/2Zef57H" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_770473-MLB110094277229_042026-AB.webp" alt="Kit Tábua de Frios em Bambu com Espátulas" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_770473-MLB110094277229_042026-AB.webp" alt="Kit Tábua de Frios em Bambu com Espátulas" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Tábua de Frios em Bambu com Espátulas</h3>
         <div class="pr">R$ 78,00<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="conjunto de assadeiras marinex opaline" href="https://meli.la/1PvKc7G" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_837843-MLA114201777924_082026-AB.webp" alt="Conjunto de Assadeiras Marinex Opaline" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_837843-MLA114201777924_082026-AB.webp" alt="Conjunto de Assadeiras Marinex Opaline" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Conjunto de Assadeiras Marinex Opaline</h3>
         <div class="pr">R$ 61,20<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="jogo de facas tramontina plenus 9 peças" href="https://meli.la/2kJLaUc" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_736022-MLA92610004880_092025-AB.webp" alt="Jogo de Facas Tramontina Plenus 9 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_736022-MLA92610004880_092025-AB.webp" alt="Jogo de Facas Tramontina Plenus 9 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Facas Tramontina Plenus 9 Peças</h3>
         <div class="pr">R$ 71,48<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit 24 talheres dourados inox premium" href="https://meli.la/2mqsuX6" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_948267-MLB115753936744_092026-AB.webp" alt="Kit 24 Talheres Dourados Inox Premium" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_948267-MLB115753936744_092026-AB.webp" alt="Kit 24 Talheres Dourados Inox Premium" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 24 Talheres Dourados Inox Premium</h3>
         <div class="pr">R$ 32,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="faqueiro tramontina búzios inox 24 peças" href="https://meli.la/2MvK8PC" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_792646-MLA100029915779_122025-AB.webp" alt="Faqueiro Tramontina Búzios Inox 24 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_792646-MLA100029915779_122025-AB.webp" alt="Faqueiro Tramontina Búzios Inox 24 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Faqueiro Tramontina Búzios Inox 24 Peças</h3>
         <div class="pr">R$ 77,38<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="aparelho de jantar e chá ryo maresia 20 peças" href="https://meli.la/34otuV3" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_619198-MLA96107579199_102025-AB.webp" alt="Aparelho de Jantar e Chá Ryo Maresia 20 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_619198-MLA96107579199_102025-AB.webp" alt="Aparelho de Jantar e Chá Ryo Maresia 20 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Aparelho de Jantar e Chá Ryo Maresia 20 Peças</h3>
         <div class="pr">R$ 379,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="aparelho de jantar sólar 16 peças vidro opalino" href="https://meli.la/2VYAC6E" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_780717-MLA123143125097_122026-AB.webp" alt="Aparelho de Jantar Sólar 16 Peças Vidro Opalino" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_780717-MLA123143125097_122026-AB.webp" alt="Aparelho de Jantar Sólar 16 Peças Vidro Opalino" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Aparelho de Jantar Sólar 16 Peças Vidro Opalino</h3>
         <div class="pr">R$ 146,79<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="aparelho de jantar tramontina floralis 20 peças" href="https://meli.la/2Y5Fqk2" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_919598-MLA95700717574_102025-AB.webp" alt="Aparelho de Jantar Tramontina Floralis 20 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_919598-MLA95700717574_102025-AB.webp" alt="Aparelho de Jantar Tramontina Floralis 20 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Aparelho de Jantar Tramontina Floralis 20 Peças</h3>
         <div class="pr">R$ 220,63<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="6 taças de cristal pasabahce 460 ml" href="https://meli.la/1t8mziz" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_926686-MLA105918497015_012026-AB.webp" alt="6 Taças de Cristal Pasabahce 460 ml" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_926686-MLA105918497015_012026-AB.webp" alt="6 Taças de Cristal Pasabahce 460 ml" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>6 Taças de Cristal Pasabahce 460 ml</h3>
         <div class="pr">R$ 58,09<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="6 taças de cristal para vinho bohemia 360 ml" href="https://meli.la/1EFMJhA" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_775917-MLA95935380047_102025-AB.webp" alt="6 Taças de Cristal para Vinho Bohemia 360 ml" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_775917-MLA95935380047_102025-AB.webp" alt="6 Taças de Cristal para Vinho Bohemia 360 ml" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>6 Taças de Cristal para Vinho Bohemia 360 ml</h3>
         <div class="pr">R$ 132,00<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="6 taças de cristal para champanhe bohemia 220 ml" href="https://meli.la/2SfwKE4" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_847380-MLA99954620069_112025-AB.webp" alt="6 Taças de Cristal para Champanhe Bohemia 220 ml" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_847380-MLA99954620069_112025-AB.webp" alt="6 Taças de Cristal para Champanhe Bohemia 220 ml" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>6 Taças de Cristal para Champanhe Bohemia 220 ml</h3>
         <div class="pr">R$ 103,00<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit 2 trilhos de mesa natalinos 40x180 cm" href="https://meli.la/2iTHBkF" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_935753-MLB121329459618_122026-AB.webp" alt="Kit 2 Trilhos de Mesa Natalinos 40x180 cm" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_935753-MLB121329459618_122026-AB.webp" alt="Kit 2 Trilhos de Mesa Natalinos 40x180 cm" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 2 Trilhos de Mesa Natalinos 40x180 cm</h3>
         <div class="pr">R$ 59,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="toalha de mesa de natal 6 lugares" href="https://meli.la/1hmM5Sj" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_832827-MLB118396242771_092026-AB.webp" alt="Toalha de Mesa de Natal 6 Lugares" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_832827-MLB118396242771_092026-AB.webp" alt="Toalha de Mesa de Natal 6 Lugares" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Toalha de Mesa de Natal 6 Lugares</h3>
         <div class="pr">R$ 49,87<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="jogo americano redondo 6 peças sousplat dourado" href="https://meli.la/1qy1God" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_869746-MLB120874007161_112026-AB.webp" alt="Jogo Americano Redondo 6 Peças Sousplat Dourado" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_869746-MLB120874007161_112026-AB.webp" alt="Jogo Americano Redondo 6 Peças Sousplat Dourado" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo Americano Redondo 6 Peças Sousplat Dourado</h3>
         <div class="pr">R$ 42,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit jogo americano redondo sousplat 38cm mesa posta cozinha jantar decorativo natal" href="https://s.shopee.com.br/8VBSE2lFpR" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-821dj-mgo4h9nc19u40a.webp" alt="Kit Jogo Americano Redondo Sousplat 38cm Mesa Posta Cozinha Jantar Decorativo Natal" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 5 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-821dj-mgo4h9nc19u40a.webp" alt="Kit Jogo Americano Redondo Sousplat 38cm Mesa Posta Cozinha Jantar Decorativo Natal" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Jogo Americano Redondo Sousplat 38cm Mesa Posta Cozinha Jantar Decorativo Natal</h3>
         <div class="pr">R$ 28,98<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="toalha de mesa natalina oxford estampada 4 6 8 lugares ceia de natal mesa posta papai noel presépio" href="https://s.shopee.com.br/3LTM4RGcSo" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ll-mrzripfx51jabd.webp" alt="Toalha de Mesa Natalina Oxford Estampada 4 6 8 Lugares Ceia de Natal Mesa Posta Papai Noel Presépio" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 3 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ll-mrzripfx51jabd.webp" alt="Toalha de Mesa Natalina Oxford Estampada 4 6 8 Lugares Ceia de Natal Mesa Posta Papai Noel Presépio" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Toalha de Mesa Natalina Oxford Estampada 4 6 8 Lugares Ceia de Natal Mesa Posta Papai Noel Presépio</h3>
         <div class="pr">R$ 44,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="caminho de mesa natal mesa posta ceia em tecido sublimado" href="https://s.shopee.com.br/9fNPc5ry26" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825a5-mtfopo0hq41zab.webp" alt="Caminho De Mesa Natal Mesa Posta Ceia Em Tecido Sublimado" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 3 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825a5-mtfopo0hq41zab.webp" alt="Caminho De Mesa Natal Mesa Posta Ceia Em Tecido Sublimado" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Caminho De Mesa Natal Mesa Posta Ceia Em Tecido Sublimado</h3>
         <div class="pr">R$ 27,34<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="toalha de mesa 4 e 6 lugares premium decorativa jacquard, damask e estrela para mesa posta e natal" href="https://s.shopee.com.br/9KkZDUbIrJ" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134201-820m7-mwq7bk3lfaip90.webp" alt="Toalha de Mesa 4 e 6 Lugares Premium Decorativa Jacquard, Damask e Estrela para Mesa Posta e Natal" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134201-820m7-mwq7bk3lfaip90.webp" alt="Toalha de Mesa 4 e 6 Lugares Premium Decorativa Jacquard, Damask e Estrela para Mesa Posta e Natal" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Toalha de Mesa 4 e 6 Lugares Premium Decorativa Jacquard, Damask e Estrela para Mesa Posta e Natal</h3>
         <div class="pr">R$ 31,97<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="caminho de mesa tema natal para mesa posta em tecido sublimado" href="https://s.shopee.com.br/1W1ht6rWIS" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-8258d-mtfp6z0un3lxb6.webp" alt="Caminho De Mesa Tema Natal Para Mesa Posta Em Tecido Sublimado" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-8258d-mtfp6z0un3lxb6.webp" alt="Caminho De Mesa Tema Natal Para Mesa Posta Em Tecido Sublimado" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Caminho De Mesa Tema Natal Para Mesa Posta Em Tecido Sublimado</h3>
         <div class="pr">R$ 28,10<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="toalha de mesa natalina 4/6 lugares estampada decorativa mesa posta festa natal reforçada" href="https://s.shopee.com.br/1BOrUVsSBt" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134201-820l4-mue1xnczlybl68.webp" alt="Toalha de Mesa Natalina 4/6 Lugares Estampada Decorativa Mesa Posta Festa Natal Reforçada" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134201-820l4-mue1xnczlybl68.webp" alt="Toalha de Mesa Natalina 4/6 Lugares Estampada Decorativa Mesa Posta Festa Natal Reforçada" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Toalha de Mesa Natalina 4/6 Lugares Estampada Decorativa Mesa Posta Festa Natal Reforçada</h3>
         <div class="pr">R$ 28,59<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="jogo de taças de vidro diamond cristal 330 ml 6 peças" href="https://s.shopee.com.br/8poIccKSpL" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lg-mr201woae6thda.webp" alt="Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 20 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lg-mr201woae6thda.webp" alt="Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo De Taças De Vidro Diamond Cristal 330 ml 6 Peças</h3>
         <div class="pr">R$ 36,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="conjunto jogo taça de vidro diamante diamond bico de jaca cristal 340ml com 6 peças transparente luxo bela flor" href="https://s.shopee.com.br/8AYbpP8uve" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l8-mwbevgz56kua7a.webp" alt="Conjunto Jogo Taça de Vidro Diamante Diamond Bico de Jaca Cristal 340ml Com 6 Peças Transparente Luxo Bela Flor" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l8-mwbevgz56kua7a.webp" alt="Conjunto Jogo Taça de Vidro Diamante Diamond Bico de Jaca Cristal 340ml Com 6 Peças Transparente Luxo Bela Flor" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Conjunto Jogo Taça de Vidro Diamante Diamond Bico de Jaca Cristal 340ml Com 6 Peças Transparente Luxo Bela Flor</h3>
         <div class="pr">R$ 34,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit 30 taças champanhe acrilicas lindas cores cristais festa" href="https://s.shopee.com.br/8fUsQMODXd" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/7c82d7a05b3ffb4859ae74d83ee7788a.webp" alt="Kit 30 taças champanhe ACRILICAS lindas cores CRISTAIS festa" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 1 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/7c82d7a05b3ffb4859ae74d83ee7788a.webp" alt="Kit 30 taças champanhe ACRILICAS lindas cores CRISTAIS festa" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 30 taças champanhe ACRILICAS lindas cores CRISTAIS festa</h3>
         <div class="pr">R$ 65,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="jogo de taça de vidro 12 / 6 unidades diamond 320ml transparente cristal 123 útil" href="https://s.shopee.com.br/70MeRGzkwl" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820m1-mvxjoh64an7nd1.webp" alt="Jogo De Taça De Vidro 12 / 6 Unidades Diamond 320ml Transparente Cristal 123 Útil" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 1 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820m1-mvxjoh64an7nd1.webp" alt="Jogo De Taça De Vidro 12 / 6 Unidades Diamond 320ml Transparente Cristal 123 Útil" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo De Taça De Vidro 12 / 6 Unidades Diamond 320ml Transparente Cristal 123 Útil</h3>
         <div class="pr">R$ 39,88<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="5 à 20 copos cristal twister 400ml, festas e eventos, transparentes com tampa e canudo coloridos" href="https://s.shopee.com.br/4B2T46IsS4" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lp-mqzbr4fozk078e.webp" alt="5 à 20 Copos Cristal Twister 400ml, Festas E Eventos, Transparentes Com Tampa E Canudo coloridos" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 397 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lp-mqzbr4fozk078e.webp" alt="5 à 20 Copos Cristal Twister 400ml, Festas E Eventos, Transparentes Com Tampa E Canudo coloridos" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>5 à 20 Copos Cristal Twister 400ml, Festas E Eventos, Transparentes Com Tampa E Canudo coloridos</h3>
         <div class="pr">R$ 28,82<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="kit tábua de queijo bambu 4 peças com 2 facas e garfo petisqueira para frios queijos e aperitivos 30cm" href="https://s.shopee.com.br/qm166snno" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lo-mukwbb0p16gz00.webp" alt="Kit Tábua de Queijo Bambu 4 Peças com 2 Facas e Garfo Petisqueira para Frios Queijos e Aperitivos 30cm" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 1 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lo-mukwbb0p16gz00.webp" alt="Kit Tábua de Queijo Bambu 4 Peças com 2 Facas e Garfo Petisqueira para Frios Queijos e Aperitivos 30cm" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Tábua de Queijo Bambu 4 Peças com 2 Facas e Garfo Petisqueira para Frios Queijos e Aperitivos 30cm</h3>
         <div class="pr">R$ 34,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="tábua de madeira pinus premium para cozinha, churrasco e frios cantos quadrados acabamento liso resistente e decorat" href="https://s.shopee.com.br/7Ag4dlCgmA" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l7-moq014zkvmklf1.webp" alt="Tábua de Madeira Pinus Premium para Cozinha, Churrasco e Frios Cantos Quadrados Acabamento Liso Resistente e Decorat" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 829 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l7-moq014zkvmklf1.webp" alt="Tábua de Madeira Pinus Premium para Cozinha, Churrasco e Frios Cantos Quadrados Acabamento Liso Resistente e Decorat" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Tábua de Madeira Pinus Premium para Cozinha, Churrasco e Frios Cantos Quadrados Acabamento Liso Resistente e Decorat</h3>
         <div class="pr">R$ 12,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="tabua de bambu petisqueira com base giratoria 360° tábua de frios petiscos giratória 100% ecológica" href="https://s.shopee.com.br/8poIcqNbk1" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-822ys-mi5yyqpvbshs08.webp" alt="Tabua De Bambu Petisqueira Com Base Giratoria 360° Tábua de Frios Petiscos Giratória 100% Ecológica" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 374 por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-822ys-mi5yyqpvbshs08.webp" alt="Tabua De Bambu Petisqueira Com Base Giratoria 360° Tábua de Frios Petiscos Giratória 100% Ecológica" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Tabua De Bambu Petisqueira Com Base Giratoria 360° Tábua de Frios Petiscos Giratória 100% Ecológica</h3>
         <div class="pr">R$ 47,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="jogo de petisqueiras tabua frios mdf mesa posta kit 2 unidades" href="https://s.shopee.com.br/1Cu6dYI8k" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ly-mt9n7ymz9vr546.webp" alt="Jogo De Petisqueiras Tabua Frios Mdf Mesa Posta Kit 2 Unidades" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 429 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ly-mt9n7ymz9vr546.webp" alt="Jogo De Petisqueiras Tabua Frios Mdf Mesa Posta Kit 2 Unidades" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo De Petisqueiras Tabua Frios Mdf Mesa Posta Kit 2 Unidades</h3>
         <div class="pr">R$ 39,92<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="petisqueira giratória bambu 28cm tábua frios bandeja petiscos mesa posta café da manhã 360 cozinha decoração" href="https://s.shopee.com.br/60U7FgbVtN" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820md-mtflu3z840lfad.webp" alt="Petisqueira Giratória Bambu 28cm Tábua Frios Bandeja Petiscos Mesa Posta Café da Manhã 360 Cozinha Decoração" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 632 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820md-mtflu3z840lfad.webp" alt="Petisqueira Giratória Bambu 28cm Tábua Frios Bandeja Petiscos Mesa Posta Café da Manhã 360 Cozinha Decoração" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Petisqueira Giratória Bambu 28cm Tábua Frios Bandeja Petiscos Mesa Posta Café da Manhã 360 Cozinha Decoração</h3>
         <div class="pr">R$ 38,89<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="mesa" data-n="tabua queijos e frios + kit espátulas 04 peças" href="https://s.shopee.com.br/50ba3rNFVQ" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mgbnmuflxgqo2b.webp" alt="Tabua Queijos e Frios + Kit Espátulas 04 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 779 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mgbnmuflxgqo2b.webp" alt="Tabua Queijos e Frios + Kit Espátulas 04 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Tabua Queijos e Frios + Kit Espátulas 04 Peças</h3>
         <div class="pr">R$ 78,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
@@ -609,200 +669,222 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Casa & conforto</h2><p>Manta, aroma, cama e banho</p></div>
       <div class="grid">
     <a class="card" data-c="casa" data-n="luminária de mesa rústica em madeira" href="https://meli.la/1Tfwqz6" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_717659-MLB107537506431_022026-AB.webp" alt="Luminária de Mesa Rústica em Madeira" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_717659-MLB107537506431_022026-AB.webp" alt="Luminária de Mesa Rústica em Madeira" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Luminária de Mesa Rústica em Madeira</h3>
         <div class="pr">R$ 62,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="abajur com cúpula de seda e led sem fio" href="https://meli.la/2m4VGi1" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_660353-MLA96224176210_102025-AB.webp" alt="Abajur com Cúpula de Seda e LED sem Fio" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_660353-MLA96224176210_102025-AB.webp" alt="Abajur com Cúpula de Seda e LED sem Fio" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Abajur com Cúpula de Seda e LED sem Fio</h3>
         <div class="pr">R$ 55,45<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="cobre leito casal dupla face 3 peças" href="https://meli.la/2CL7sCc" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_647116-MLB117878390095_092026-AB.webp" alt="Cobre Leito Casal Dupla Face 3 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_647116-MLB117878390095_092026-AB.webp" alt="Cobre Leito Casal Dupla Face 3 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Cobre Leito Casal Dupla Face 3 Peças</h3>
         <div class="pr">R$ 78,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de lençol queen percal 400 fios" href="https://meli.la/2ttu7ZL" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_717952-MLB120721796281_112026-AB.webp" alt="Jogo de Lençol Queen Percal 400 Fios" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_717952-MLB120721796281_112026-AB.webp" alt="Jogo de Lençol Queen Percal 400 Fios" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Lençol Queen Percal 400 Fios</h3>
         <div class="pr">R$ 63,89<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de toalhas karsten bosco 4 peças" href="https://meli.la/13vcvJR" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_800180-MLA96101701387_102025-AB.webp" alt="Jogo de Toalhas Karsten Bosco 4 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_800180-MLA96101701387_102025-AB.webp" alt="Jogo de Toalhas Karsten Bosco 4 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Toalhas Karsten Bosco 4 Peças</h3>
         <div class="pr">R$ 125,91<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de toalhas buddemeyer bella extra soft" href="https://meli.la/1mr2E9x" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_947482-MLA99701000484_122025-AB.webp" alt="Jogo de Toalhas Buddemeyer Bella Extra Soft" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_947482-MLA99701000484_122025-AB.webp" alt="Jogo de Toalhas Buddemeyer Bella Extra Soft" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Toalhas Buddemeyer Bella Extra Soft</h3>
         <div class="pr">R$ 209,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="manta de algodão artesanal 2,40x1,80 m" href="https://meli.la/2pWKgvo" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_990798-MLA113964098105_062026-AB.webp" alt="Manta de Algodão Artesanal 2,40x1,80 m" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_990798-MLA113964098105_062026-AB.webp" alt="Manta de Algodão Artesanal 2,40x1,80 m" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Manta de Algodão Artesanal 2,40x1,80 m</h3>
         <div class="pr">R$ 40,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="manta de tricô para sofá 150x90 cm" href="https://meli.la/1tjkJjU" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_844190-MLB80202197371_102024-AB.webp" alt="Manta de Tricô para Sofá 150x90 cm" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_844190-MLB80202197371_102024-AB.webp" alt="Manta de Tricô para Sofá 150x90 cm" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Manta de Tricô para Sofá 150x90 cm</h3>
         <div class="pr">R$ 175,49<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="kit 4 velas aromáticas decorativas" href="https://meli.la/2aK9ipK" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_604169-MLA116768887063_082026-AB.webp" alt="Kit 4 Velas Aromáticas Decorativas" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_604169-MLA116768887063_082026-AB.webp" alt="Kit 4 Velas Aromáticas Decorativas" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 4 Velas Aromáticas Decorativas</h3>
         <div class="pr">R$ 73,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="difusor aromatizador umidificador 300 ml" href="https://meli.la/1t85bdr" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_919535-MLB117138271529_092026-AB.webp" alt="Difusor Aromatizador Umidificador 300 ml" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_919535-MLB117138271529_092026-AB.webp" alt="Difusor Aromatizador Umidificador 300 ml" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Difusor Aromatizador Umidificador 300 ml</h3>
         <div class="pr">R$ 59,99<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="kit 3 difusores elétricos de porcelana via aroma" href="https://meli.la/2sKqLet" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_727159-MLU73714901260_012024-AB.webp" alt="Kit 3 Difusores Elétricos de Porcelana Via Aroma" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_727159-MLU73714901260_012024-AB.webp" alt="Kit 3 Difusores Elétricos de Porcelana Via Aroma" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 3 Difusores Elétricos de Porcelana Via Aroma</h3>
         <div class="pr">R$ 135,00<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="difusor de aroma sem fio de parede | umidificador e desodorizador de ambientes" href="https://s.shopee.com.br/4VfJSj8XgF" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-820nm-mny3khec3g1u51.webp" alt="Difusor de Aroma Sem Fio de Parede | Umidificador e Desodorizador de Ambientes" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 5 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-820nm-mny3khec3g1u51.webp" alt="Difusor de Aroma Sem Fio de Parede | Umidificador e Desodorizador de Ambientes" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Difusor de Aroma Sem Fio de Parede | Umidificador e Desodorizador de Ambientes</h3>
         <div class="pr">R$ 24,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="essência lavanda via aroma - 10ml" href="https://s.shopee.com.br/2Laoskymtp" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-81zw4-mmrt1fvxfqbq80.webp" alt="Essência Lavanda Via Aroma - 10ml" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-81zw4-mmrt1fvxfqbq80.webp" alt="Essência Lavanda Via Aroma - 10ml" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Essência Lavanda Via Aroma - 10ml</h3>
         <div class="pr">R$ 19,00<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="coala difusor de aromas cha branco 100 ml" href="https://s.shopee.com.br/2qX5Tgesjr" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7rceq-lslqdaemd3cj7a.webp" alt="Coala Difusor de Aromas Cha Branco 100 ml" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7rceq-lslqdaemd3cj7a.webp" alt="Coala Difusor de Aromas Cha Branco 100 ml" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Coala Difusor de Aromas Cha Branco 100 ml</h3>
         <div class="pr">R$ 20,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="coala difusor de aromas e ambientes com varetas 100ml - 1 unidade" href="https://s.shopee.com.br/5frGqu7DBp" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820mc-mmvsbpmdybk19d.webp" alt="COALA DIFUSOR DE AROMAS E AMBIENTES COM VARETAS 100ML - 1 UNIDADE" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 3 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820mc-mmvsbpmdybk19d.webp" alt="COALA DIFUSOR DE AROMAS E AMBIENTES COM VARETAS 100ML - 1 UNIDADE" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>COALA DIFUSOR DE AROMAS E AMBIENTES COM VARETAS 100ML - 1 UNIDADE</h3>
         <div class="pr">R$ 15,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="difusor de aroma sem fio de parede | umidificador e desodorizador de ambientes" href="https://s.shopee.com.br/3B9vsJpvWC" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825aq-mr8t6cc6obuuef.webp" alt="Difusor de Aroma Sem Fio de Parede | Umidificador e Desodorizador de Ambientes" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825aq-mr8t6cc6obuuef.webp" alt="Difusor de Aroma Sem Fio de Parede | Umidificador e Desodorizador de Ambientes" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Difusor de Aroma Sem Fio de Parede | Umidificador e Desodorizador de Ambientes</h3>
         <div class="pr">R$ 22,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="essência concentrada 100 ml aromas premium hs para aromatizantes difusor velas lembrancinhas" href="https://s.shopee.com.br/8fUsQRDT1k" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l9-mr2152omohdxef.webp" alt="Essência Concentrada 100 Ml Aromas Premium HS PARA AROMATIZANTES DIFUSOR VELAS LEMBRANCINHAS" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l9-mr2152omohdxef.webp" alt="Essência Concentrada 100 Ml Aromas Premium HS PARA AROMATIZANTES DIFUSOR VELAS LEMBRANCINHAS" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Essência Concentrada 100 Ml Aromas Premium HS PARA AROMATIZANTES DIFUSOR VELAS LEMBRANCINHAS</h3>
         <div class="pr">R$ 21,51<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de lençol 400 fios extra macio c/ fronhas ponto palito berço solteiro casal queen king 02 e 03 peças" href="https://s.shopee.com.br/BWKIpMwTV" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m6peqntiscvk4c.webp" alt="Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 50 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m6peqntiscvk4c.webp" alt="Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças</h3>
         <div class="pr">R$ 12,79<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de lençol 400 fios ponto palito tecido leve suave berço solteiro casal queen king 02 e 03 peças" href="https://s.shopee.com.br/4B2T4C3K7E" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mkce515eat4w1c.webp" alt="Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 20 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mkce515eat4w1c.webp" alt="Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças</h3>
         <div class="pr">R$ 12,79<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de lençol 400 fios toque suave e acetinado berço solteiro casal queen king 02 e 03 peças" href="https://s.shopee.com.br/1qeYHutn96" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m82atd2bm5f53a.webp" alt="Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 10 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m82atd2bm5f53a.webp" alt="Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo de Lençol 400 fios Toque Suave e Acetinado Berço Solteiro Casal Queen King 02 e 03 Peças</h3>
         <div class="pr">R$ 15,89<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="jogo de lençol 400 fios micropercal 3 peças cama casal queen king solteiro elástico toque macio" href="https://s.shopee.com.br/907ip66W9F" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820m9-mtb3g1rx9p1cf5.webp" alt="Jogo De Lençol 400 Fios Micropercal 3 Peças Cama Casal Queen King Solteiro Elástico Toque Macio" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 10 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820m9-mtb3g1rx9p1cf5.webp" alt="Jogo De Lençol 400 Fios Micropercal 3 Peças Cama Casal Queen King Solteiro Elástico Toque Macio" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Jogo De Lençol 400 Fios Micropercal 3 Peças Cama Casal Queen King Solteiro Elástico Toque Macio</h3>
         <div class="pr">R$ 31,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="casa" data-n="lencol micropercal 400 fios jogo de cama casal, queen, king 03 peças solteiro e berço 2pçs" href="https://s.shopee.com.br/9pgpodlH1R" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjg19lc73bia33.webp" alt="Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e Berço 2Pçs" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-81ztc-mjg19lc73bia33.webp" alt="Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e Berço 2Pçs" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Lencol Micropercal 400 Fios Jogo De Cama Casal, Queen, King 03 Peças Solteiro e Berço 2Pçs</h3>
         <div class="pr">R$ 33,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
@@ -811,92 +893,102 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Presentes pra ela</h2><p>Presentes que parecem caros</p></div>
       <div class="grid">
     <a class="card" data-c="ela" data-n="relógio champion feminino prata" href="https://meli.la/2Te6e3R" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_633373-MLA120793379913_112026-AB.webp" alt="Relógio Champion Feminino Prata" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_633373-MLA120793379913_112026-AB.webp" alt="Relógio Champion Feminino Prata" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Relógio Champion Feminino Prata</h3>
         <div class="pr">R$ 191,96<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="bolsa e carteira feminina transversal" href="https://meli.la/2JZqSiL" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_937407-MLA99448808650_112025-AB.webp" alt="Bolsa e Carteira Feminina Transversal" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_937407-MLA99448808650_112025-AB.webp" alt="Bolsa e Carteira Feminina Transversal" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Bolsa e Carteira Feminina Transversal</h3>
         <div class="pr">R$ 67,89<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="kit relógio, colar e brincos ponto de luz" href="https://meli.la/21dP3De" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_981420-MLA95134441788_102025-AB.webp" alt="Kit Relógio, Colar e Brincos Ponto de Luz" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_981420-MLA95134441788_102025-AB.webp" alt="Kit Relógio, Colar e Brincos Ponto de Luz" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Relógio, Colar e Brincos Ponto de Luz</h3>
         <div class="pr">R$ 145,40<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="conjunto colar e brinco zircônia folheado a ouro" href="https://meli.la/2z32snG" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_767135-MLB112310218450_062026-AB.webp" alt="Conjunto Colar e Brinco Zircônia Folheado a Ouro" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_767135-MLB112310218450_062026-AB.webp" alt="Conjunto Colar e Brinco Zircônia Folheado a Ouro" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Conjunto Colar e Brinco Zircônia Folheado a Ouro</h3>
         <div class="pr">R$ 38,70<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="conjunto de relógio e joias, kit&#39;s podem conter colar, pulseira, brincos e anel(não acompanha caixa)" href="https://s.shopee.com.br/3g6CTQNB2Y" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-823rm-moikwxbe9zwi04.webp" alt="Conjunto de relógio e joias, Kit&#39;s podem conter colar, pulseira, brincos e anel(NÃO ACOMPANHA CAIXA)" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 10 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-823rm-moikwxbe9zwi04.webp" alt="Conjunto de relógio e joias, Kit&#39;s podem conter colar, pulseira, brincos e anel(NÃO ACOMPANHA CAIXA)" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Conjunto de relógio e joias, Kit&#39;s podem conter colar, pulseira, brincos e anel(NÃO ACOMPANHA CAIXA)</h3>
         <div class="pr">R$ 13,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="kit body splash feminino arabe 60ml shakan coroa amber sereia rubi ametysta presente bolsa ambarados" href="https://s.shopee.com.br/8Ks220ntHS" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820md-mwransakomiob7.webp" alt="Kit Body Splash Feminino Arabe 60ml Shakan Coroa Amber Sereia Rubi Ametysta Presente Bolsa Ambarados" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820md-mwransakomiob7.webp" alt="Kit Body Splash Feminino Arabe 60ml Shakan Coroa Amber Sereia Rubi Ametysta Presente Bolsa Ambarados" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Body Splash Feminino Arabe 60ml Shakan Coroa Amber Sereia Rubi Ametysta Presente Bolsa Ambarados</h3>
         <div class="pr">R$ 15,89<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="kit 2 perfumes masculino e feminino luxo presente casal elegante" href="https://s.shopee.com.br/LpkVJrXkD" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820me-mqwbvnl6c2ys1d.webp" alt="Kit 2 Perfumes Masculino e Feminino Luxo Presente Casal Elegante" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 924 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820me-mqwbvnl6c2ys1d.webp" alt="Kit 2 Perfumes Masculino e Feminino Luxo Presente Casal Elegante" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 2 Perfumes Masculino e Feminino Luxo Presente Casal Elegante</h3>
         <div class="pr">R$ 32,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="kit body splash dolce + florata red 200ml feminino – 2 unidades presente feminino" href="https://s.shopee.com.br/115RIYbP0P" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lg-mtdyn13q445cbb.webp" alt="Kit Body Splash Dolce + Florata Red 200ml Feminino – 2 Unidades Presente Feminino" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 719 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lg-mtdyn13q445cbb.webp" alt="Kit Body Splash Dolce + Florata Red 200ml Feminino – 2 Unidades Presente Feminino" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Body Splash Dolce + Florata Red 200ml Feminino – 2 Unidades Presente Feminino</h3>
         <div class="pr">R$ 44,00<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="conjunto de joias femininas 58 peças - colares / brincos / anéis , dourados , a prova d&#39;água , presentes para mulheres" href="https://s.shopee.com.br/BWKJ2VInM" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820md-mwuswng0mxog2f.webp" alt="Conjunto de Joias Femininas 58 Peças - Colares / Brincos / Anéis , Dourados , A Prova d&#39;Água , Presentes para Mulheres" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 706 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820md-mwuswng0mxog2f.webp" alt="Conjunto de Joias Femininas 58 Peças - Colares / Brincos / Anéis , Dourados , A Prova d&#39;Água , Presentes para Mulheres" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Conjunto de Joias Femininas 58 Peças - Colares / Brincos / Anéis , Dourados , A Prova d&#39;Água , Presentes para Mulheres</h3>
         <div class="pr">R$ 49,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ela" data-n="kit 10/20 porta cartão carteira feminina masculina slim básica para presente dia dos pais" href="https://s.shopee.com.br/40j2s5yIHc" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ls-mpp6059q3lz51f.webp" alt="KIT 10/20 Porta cartão Carteira Feminina Masculina slim básica para presente dia dos pais" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 86 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ls-mpp6059q3lz51f.webp" alt="KIT 10/20 Porta cartão Carteira Feminina Masculina slim básica para presente dia dos pais" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>KIT 10/20 Porta cartão Carteira Feminina Masculina slim básica para presente dia dos pais</h3>
         <div class="pr">R$ 44,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
@@ -905,83 +997,92 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Réveillon</h2><p>Brilho e brinde pra virada</p></div>
       <div class="grid">
     <a class="card" data-c="reveillon" data-n="cortina de luz 300 leds 3x3 m" href="https://meli.la/1VTJ954" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_996903-MLB80381439624_112024-AB.webp" alt="Cortina de Luz 300 LEDs 3x3 m" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_996903-MLB80381439624_112024-AB.webp" alt="Cortina de Luz 300 LEDs 3x3 m" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Cortina de Luz 300 LEDs 3x3 m</h3>
         <div class="pr">R$ 33,90<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="balão metalizado 2027 gigante 75 cm" href="https://meli.la/29ARnpW" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_683215-MLA119576783804_112026-AB.webp" alt="Balão Metalizado 2027 Gigante 75 cm" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_683215-MLA119576783804_112026-AB.webp" alt="Balão Metalizado 2027 Gigante 75 cm" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Balão Metalizado 2027 Gigante 75 cm</h3>
         <div class="pr">R$ 33,09<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="kit decoração ano novo 2027 com balões e cortinas" href="https://meli.la/1QLiViG" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://http2.mlstatic.com/D_NQ_NP_2X_981586-MLB117367342696_102026-AB.webp" alt="Kit Decoração Ano Novo 2027 com Balões e Cortinas" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">ESCOLHA DA GABI</span><img src="https://http2.mlstatic.com/D_NQ_NP_2X_981586-MLB117367342696_102026-AB.webp" alt="Kit Decoração Ano Novo 2027 com Balões e Cortinas" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Decoração Ano Novo 2027 com Balões e Cortinas</h3>
         <div class="pr">R$ 28,09<small>Mercado Livre</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="kit decoração ano novo 2027 balões bexiga branco + dourado cromado + números metalizados 2027 réveillon" href="https://s.shopee.com.br/9KkZDuQjN6" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l7-mwiveju0e77maa.webp" alt="Kit Decoração Ano Novo 2027 Balões Bexiga Branco + Dourado Cromado + Números Metalizados 2027 Réveillon" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 1 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l7-mwiveju0e77maa.webp" alt="Kit Decoração Ano Novo 2027 Balões Bexiga Branco + Dourado Cromado + Números Metalizados 2027 Réveillon" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Decoração Ano Novo 2027 Balões Bexiga Branco + Dourado Cromado + Números Metalizados 2027 Réveillon</h3>
         <div class="pr">R$ 27,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="kit balão metalizado 2027 40cm 70cm feliz ano novo prata dourado decoração ano novo réveillon festa" href="https://s.shopee.com.br/9KkZDv3z6B" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lk-mueznxcbnair46.webp" alt="Kit Balão Metalizado 2027 40cm 70cm Feliz Ano Novo Prata Dourado Decoração Ano Novo Réveillon Festa" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 1 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lk-mueznxcbnair46.webp" alt="Kit Balão Metalizado 2027 40cm 70cm Feliz Ano Novo Prata Dourado Decoração Ano Novo Réveillon Festa" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Balão Metalizado 2027 40cm 70cm Feliz Ano Novo Prata Dourado Decoração Ano Novo Réveillon Festa</h3>
         <div class="pr">R$ 24,80<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="painel de mesa ano novo 2027 redondo 50cm réveillon festa decoração feliz ano novo dourado envio imediato" href="https://s.shopee.com.br/A00G19ae22" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lq-msd24zhokumf80.webp" alt="Painel de Mesa Ano Novo 2027 Redondo 50cm Réveillon Festa Decoração Feliz Ano Novo Dourado Envio Imediato" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 552 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lq-msd24zhokumf80.webp" alt="Painel de Mesa Ano Novo 2027 Redondo 50cm Réveillon Festa Decoração Feliz Ano Novo Dourado Envio Imediato" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Painel de Mesa Ano Novo 2027 Redondo 50cm Réveillon Festa Decoração Feliz Ano Novo Dourado Envio Imediato</h3>
         <div class="pr">R$ 49,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="kit 5 lança confete metaliado dourado prata multicolor rose 30cm reveillon" href="https://s.shopee.com.br/qm16JnTzh" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-81zuh-ml5f1ep8rvgl30.webp" alt="KIT 5 Lança Confete Metaliado Dourado Prata Multicolor Rose 30cm Reveillon" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 573 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-81zuh-ml5f1ep8rvgl30.webp" alt="KIT 5 Lança Confete Metaliado Dourado Prata Multicolor Rose 30cm Reveillon" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>KIT 5 Lança Confete Metaliado Dourado Prata Multicolor Rose 30cm Reveillon</h3>
         <div class="pr">R$ 44,72<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="painel feliz ano novo/réveillon tnt estampado decoração temática dourado comemoração fim de ano" href="https://s.shopee.com.br/5Av0GHx2aJ" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820m8-mt5wgar333lzd7.webp" alt="Painel Feliz Ano Novo/Réveillon TNT Estampado Decoração temática Dourado Comemoração Fim de Ano" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 381 por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820m8-mt5wgar333lzd7.webp" alt="Painel Feliz Ano Novo/Réveillon TNT Estampado Decoração temática Dourado Comemoração Fim de Ano" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Painel Feliz Ano Novo/Réveillon TNT Estampado Decoração temática Dourado Comemoração Fim de Ano</h3>
         <div class="pr">R$ 17,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="reveillon" data-n="kit balões 2027 + bexiga cromado + 2 cortinas dourado metalizado decoração festa ano novo réveillon natal personalizado" href="https://s.shopee.com.br/8poId2N5kz" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825bb-mt8i5szvgyyq4a.webp" alt="Kit Balões 2027 + Bexiga Cromado + 2 cortinas Dourado Metalizado Decoração Festa Ano Novo Réveillon Natal Personalizado" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 936 por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825bb-mt8i5szvgyyq4a.webp" alt="Kit Balões 2027 + Bexiga Cromado + 2 cortinas Dourado Metalizado Decoração Festa Ano Novo Réveillon Natal Personalizado" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit Balões 2027 + Bexiga Cromado + 2 cortinas Dourado Metalizado Decoração Festa Ano Novo Réveillon Natal Personalizado</h3>
         <div class="pr">R$ 47,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
@@ -990,101 +1091,112 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Verão & praia</h2><p>Praia, piscina e calor sem sufoco</p></div>
       <div class="grid">
     <a class="card" data-c="verao" data-n="saida de praia moda praia banho verão camisão tecido leve com botão" href="https://s.shopee.com.br/5qAh3X3NYQ" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mickq2xdpdz74a.webp" alt="Saida De Praia Moda Praia Banho Verão Camisão Tecido Leve Com Botão" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 5 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-81z1k-mickq2xdpdz74a.webp" alt="Saida De Praia Moda Praia Banho Verão Camisão Tecido Leve Com Botão" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Saida De Praia Moda Praia Banho Verão Camisão Tecido Leve Com Botão</h3>
         <div class="pr">R$ 37,50<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="conjunto 2 peças kimono + short duna feminino moda praia azul lilas roxo verde saida de praia quimono marrom cardigan" href="https://s.shopee.com.br/5qAh3Xgydh" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lw-mum41b8vwy6a7a.webp" alt="Conjunto 2 Peças Kimono + Short Duna Feminino Moda Praia Azul Lilas Roxo Verde Saida de Praia Quimono Marrom Cardigan" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 5 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lw-mum41b8vwy6a7a.webp" alt="Conjunto 2 Peças Kimono + Short Duna Feminino Moda Praia Azul Lilas Roxo Verde Saida de Praia Quimono Marrom Cardigan" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Conjunto 2 Peças Kimono + Short Duna Feminino Moda Praia Azul Lilas Roxo Verde Saida de Praia Quimono Marrom Cardigan</h3>
         <div class="pr">R$ 38,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="conjunto 2 peças kimono + short duna feminino blogueira 2026 moda praia saida de praia quimono" href="https://s.shopee.com.br/9fNPcb16Ij" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lr-mvnv7dxgh6o327.webp" alt="Conjunto 2 Peças Kimono + Short Duna Feminino Blogueira 2026 Moda Praia Saida de Praia Quimono" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 3 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lr-mvnv7dxgh6o327.webp" alt="Conjunto 2 Peças Kimono + Short Duna Feminino Blogueira 2026 Moda Praia Saida de Praia Quimono" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Conjunto 2 Peças Kimono + Short Duna Feminino Blogueira 2026 Moda Praia Saida de Praia Quimono</h3>
         <div class="pr">R$ 39,58<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="saida de praia plus size feminina em trico vazado decote em v manga curta moda verao premiun" href="https://s.shopee.com.br/8AYbpqy5Wl" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lz-mr8w8q9eumme48.webp" alt="Saida de Praia Plus Size Feminina Em Trico Vazado Decote em V Manga Curta Moda Verao Premiun" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lz-mr8w8q9eumme48.webp" alt="Saida de Praia Plus Size Feminina Em Trico Vazado Decote em V Manga Curta Moda Verao Premiun" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Saida de Praia Plus Size Feminina Em Trico Vazado Decote em V Manga Curta Moda Verao Premiun</h3>
         <div class="pr">R$ 28,00<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="shortinho saida de praia piscina moda feminina seca rápido p ao gg" href="https://s.shopee.com.br/5qAh3a26BM" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l6-mv7skkthepz750.webp" alt="Shortinho Saida De Praia Piscina Moda Feminina Seca Rápido P ao GG" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820l6-mv7skkthepz750.webp" alt="Shortinho Saida De Praia Piscina Moda Feminina Seca Rápido P ao GG" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Shortinho Saida De Praia Piscina Moda Feminina Seca Rápido P ao GG</h3>
         <div class="pr">R$ 23,12<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="bolsa de praia feminina bolsa redonda de palha bolsa transversal de verão" href="https://s.shopee.com.br/6fjo37gViT" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7ra1k-m5akn8nsogob6d.webp" alt="Bolsa de praia feminina bolsa redonda de palha bolsa transversal de verão" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 2 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7ra1k-m5akn8nsogob6d.webp" alt="Bolsa de praia feminina bolsa redonda de palha bolsa transversal de verão" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Bolsa de praia feminina bolsa redonda de palha bolsa transversal de verão</h3>
         <div class="pr">R$ 25,80<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="kit 3 short tactel feminino casual saida de praia corrida shorts academia shortinho caminhada" href="https://s.shopee.com.br/80FBdaAycR" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-82585-ms0h0sadotfsf3.webp" alt="KIT 3 short tactel feminino casual saida de praia corrida shorts academia shortinho caminhada" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 1 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-82585-ms0h0sadotfsf3.webp" alt="KIT 3 short tactel feminino casual saida de praia corrida shorts academia shortinho caminhada" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>KIT 3 short tactel feminino casual saida de praia corrida shorts academia shortinho caminhada</h3>
         <div class="pr">R$ 38,92<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="saida de banho chamise praia clube verão tecido dunas" href="https://s.shopee.com.br/7VIv2fq8LQ" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ln-mnegchmenyf4a0.webp" alt="Saida de Banho Chamise Praia Clube Verão Tecido Dunas" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 1 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820ln-mnegchmenyf4a0.webp" alt="Saida de Banho Chamise Praia Clube Verão Tecido Dunas" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Saida de Banho Chamise Praia Clube Verão Tecido Dunas</h3>
         <div class="pr">R$ 37,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="ventilador de mesa prime air maxx force 6 pás 60w avte01" href="https://s.shopee.com.br/7KzUqQghGC" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825a4-mudirk0nhngna6.webp" alt="Ventilador de Mesa Prime Air Maxx Force 6 pás 60W AVTE01" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 10 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825a4-mudirk0nhngna6.webp" alt="Ventilador de Mesa Prime Air Maxx Force 6 pás 60W AVTE01" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Ventilador de Mesa Prime Air Maxx Force 6 pás 60W AVTE01</h3>
         <div class="pr">R$ 119,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="ventilador de mesa 30 cm 6 pás com 3 velocidades - vsp-30-b - mondial" href="https://s.shopee.com.br/7pvlRMMRjb" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825a1-mtxw00fm6fwl7c.webp" alt="Ventilador de mesa 30 cm 6 pás com 3 velocidades - VSP-30-B - Mondial" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-825a1-mtxw00fm6fwl7c.webp" alt="Ventilador de mesa 30 cm 6 pás com 3 velocidades - VSP-30-B - Mondial" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Ventilador de mesa 30 cm 6 pás com 3 velocidades - VSP-30-B - Mondial</h3>
         <div class="pr">R$ 139,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="verao" data-n="ventilador de mesa mondial vsp-40-b 40cm, 6 pás, 140w, preto" href="https://s.shopee.com.br/2gDfHs6vXf" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7rd5p-lxa14pyxjjom51.webp" alt="Ventilador de Mesa Mondial VSP-40-B 40cm, 6 Pás, 140W, Preto" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-7rd5p-lxa14pyxjjom51.webp" alt="Ventilador de Mesa Mondial VSP-40-B 40cm, 6 Pás, 140W, Preto" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Ventilador de Mesa Mondial VSP-40-B 40cm, 6 Pás, 140W, Preto</h3>
         <div class="pr">R$ 144,90<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
@@ -1093,56 +1205,62 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:0 20px 36px;max
       <div class="sh"><h2>Férias & viagem</h2><p>Mala pronta pra viajar</p></div>
       <div class="grid">
     <a class="card" data-c="ferias" data-n="mochila executiva impermeável unissex reforçada com cabo de aço para notebook 15.6&#39;&#39; grande capacidade viagem trabalho" href="https://s.shopee.com.br/3g6CTdVXOl" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/sg-11134201-8259w-mwdnod18hmgz5a.webp" alt="Mochila Executiva Impermeável Unissex Reforçada com Cabo de Aço para Notebook 15.6&#39;&#39; Grande Capacidade Viagem Trabalho" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 5 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/sg-11134201-8259w-mwdnod18hmgz5a.webp" alt="Mochila Executiva Impermeável Unissex Reforçada com Cabo de Aço para Notebook 15.6&#39;&#39; Grande Capacidade Viagem Trabalho" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Mochila Executiva Impermeável Unissex Reforçada com Cabo de Aço para Notebook 15.6&#39;&#39; Grande Capacidade Viagem Trabalho</h3>
         <div class="pr">R$ 32,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ferias" data-n="kit 3/5/10 saco a vácuo com ou sem bomba manual para roupas organização mala viagem guarda roupas" href="https://s.shopee.com.br/2gDfHo8TPk" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/cn-11134207-820l4-mt56zwbyjeve83.webp" alt="KIT 3/5/10 Saco a Vácuo com ou sem Bomba Manual para Roupas Organização Mala Viagem Guarda Roupas" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/cn-11134207-820l4-mt56zwbyjeve83.webp" alt="KIT 3/5/10 Saco a Vácuo com ou sem Bomba Manual para Roupas Organização Mala Viagem Guarda Roupas" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>KIT 3/5/10 Saco a Vácuo com ou sem Bomba Manual para Roupas Organização Mala Viagem Guarda Roupas</h3>
         <div class="pr">R$ 17,51<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ferias" data-n="mochila masculina esportiva impermeável para notebook, mochila escolar de viagem e trabalho" href="https://s.shopee.com.br/BWKJDmReg" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820me-mljzudnhshdw7f.webp" alt="Mochila Masculina Esportiva Impermeável para Notebook, Mochila Escolar de Viagem e Trabalho" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 4 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820me-mljzudnhshdw7f.webp" alt="Mochila Masculina Esportiva Impermeável para Notebook, Mochila Escolar de Viagem e Trabalho" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Mochila Masculina Esportiva Impermeável para Notebook, Mochila Escolar de Viagem e Trabalho</h3>
         <div class="pr">R$ 44,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ferias" data-n="mala de bordo 360° ad, leve no avião. 2 zíperes, expansíveis rodinha duplo 9kg 10kg novo 2024 codigo:2024a-2025a" href="https://s.shopee.com.br/7pvlRJsruy" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-mabjs504o5fda2.webp" alt="Mala De Bordo 360° ad, leve no avião. 2 zíperes, expansíveis rodinha duplo 9kg 10kg novo 2024 codigo:2024A-2025A" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 3 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-mabjs504o5fda2.webp" alt="Mala De Bordo 360° ad, leve no avião. 2 zíperes, expansíveis rodinha duplo 9kg 10kg novo 2024 codigo:2024A-2025A" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Mala De Bordo 360° ad, leve no avião. 2 zíperes, expansíveis rodinha duplo 9kg 10kg novo 2024 codigo:2024A-2025A</h3>
         <div class="pr">R$ 149,99<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ferias" data-n="mochila de viagem masculina e feminina impermeável e reforçada com compartimento para notebook" href="https://s.shopee.com.br/3LTM53aT1r" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lt-mqlaz28gmeps37.webp" alt="Mochila de Viagem Masculina e Feminina Impermeável e Reforçada com Compartimento para Notebook" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 3 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-820lt-mqlaz28gmeps37.webp" alt="Mochila de Viagem Masculina e Feminina Impermeável e Reforçada com Compartimento para Notebook" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Mochila de Viagem Masculina e Feminina Impermeável e Reforçada com Compartimento para Notebook</h3>
         <div class="pr">R$ 79,98<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a>
     <a class="card" data-c="ferias" data-n="kit 6-7 pecas bolsa organizadoras para mala roupas bagagem viagem" href="https://s.shopee.com.br/7VIv2j70B0" target="_blank" rel="noopener sponsored">
-      <div class="ft"><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m2mzj8to2xw392.webp" alt="Kit 6-7 Pecas Bolsa Organizadoras Para Mala Roupas Bagagem Viagem" loading="lazy" width="400" height="400"></div>
+      <div class="ft"><span class="selo-c">MAIS VENDIDO · 3 mil+ por mês</span><img src="https://down-bs-br.img.susercontent.com/br-11134207-7r98o-m2mzj8to2xw392.webp" alt="Kit 6-7 Pecas Bolsa Organizadoras Para Mala Roupas Bagagem Viagem" loading="lazy" width="400" height="400"></div>
       <div class="tx">
         <h3>Kit 6-7 Pecas Bolsa Organizadoras Para Mala Roupas Bagagem Viagem</h3>
         <div class="pr">R$ 20,98<small>Shopee</small></div>
-        <span class="bt">Ver oferta
+        <span class="pz">Preço pode subir a qualquer hora</span>
+        <span class="bt">COMPRAR AGORA
           <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
       </div>
     </a></div>
